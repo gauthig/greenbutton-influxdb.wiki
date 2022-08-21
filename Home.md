@@ -10,6 +10,11 @@
 
 - How can I get more details of my energy usage?  Look at something like VUE (https://www.emporiaenergy.com/) and then bring that data back with other github projects.
 
+## Time 
+- Normal all green button extracts are in local time and this is assumed.  The program will convert to UTC time which is the standard for influxdb.  You may explicitly set your time zone in the tool of choice when reporting.  Grafana converts the data to local browser time zone by default.
+
+- Added a tag for month, since it is convoluted to group by month in influxql.  But it will be calendar month not billing month.  Due to weekends and holidays, it seems that the billing date shifts over the year.  
+
 ## SCE Green Button Data format
 SCE updated the Net Metering format for all NEM 2.0 customers.
 ![](https://github.com/gauthig/sce-greenbutton/blob/main/images/SCE%20new%20NEM%20format.png)
