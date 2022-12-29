@@ -1,5 +1,5 @@
 # Welcome to the wiki!
-
+## [Instructions for json config file](https://github.com/gauthig/greenbutton-influxdb/wiki/JSON-Config-File-Explained)
 ## General FAQs
 
 - Why did I use csv and not xml?  Sending xml to influx works great but is converted and consumes high memory/cpu.  Many people are running this type of influx/grafana stack on a RasberryPI and thus running with csv, allows for an entire year of import to take a few seconds and little memory. 
